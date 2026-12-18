@@ -1,0 +1,48 @@
+{
+  "name": "dsh-video-workbench",
+  "version": "1.0.0",
+  "description": "视频工作台 · 分镜、H3 本地试镜、剪辑、Blender 关键点白模与技术复核",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "video"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "license": "UNLICENSED",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "scripts/",
+    "skill/",
+    "references/",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ricado-hub/dsh-video-workbench.git"
+  },
+  "homepage": "https://github.com/Ricado-hub/dsh-video-workbench"
+}
